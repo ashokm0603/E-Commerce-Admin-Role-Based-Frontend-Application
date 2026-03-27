@@ -135,3 +135,15 @@ a {
   transform: skew(-20deg);
 
 }
+
+#search-Input{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+}
+#search-Input input{
+  border: 2px solid black;
+  margin: 20px;
+  width: 500px;
+}
